@@ -263,7 +263,7 @@ OLLAMA_MODEL=qwen3:14b
 GROQ_MODEL=mixtral-8x7b-32768
 
 # OpenAI models
-OPENAI_MODEL=gpt-4o
+OPENAI_MODEL=gpt-5-nano
 ```
 
 ## Contributing
