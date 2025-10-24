@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+python-dotenv
+langchain-ollama
+langchain-groq
+langchain-openai
+litellm
