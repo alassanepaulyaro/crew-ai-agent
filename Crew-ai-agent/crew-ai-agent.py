@@ -67,7 +67,7 @@ def get_llm(provider=None):
         return LLM(model=f"groq/{model}")
 
     elif provider == "openai":
-        model = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+        model = os.getenv("OPENAI_MODEL", "gpt-5-nano")
         api_key = os.getenv("OPENAI_API_KEY")
         if not api_key:
             raise ValueError("OPENAI_API_KEY is required when using OpenAI provider")

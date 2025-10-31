@@ -1,0 +1,54 @@
+[project]
+name = "travel-agent"
+version = "0.2.0"
+description = "CrewAI-powered travel planning agent with multi-provider LLM support (OpenAI, Anthropic, Ollama)"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+authors = [
+    {name = "CrewAI Travel Agent", email = "noreply@example.com"}
+]
+keywords = ["crewai", "ai", "travel", "itinerary", "ollama", "openai", "anthropic", "multi-agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+dependencies = [
+    "crewai>=0.11.0",
+    "crewai-tools>=0.1.0",
+    "pydantic>=2.0.0",
+    "litellm>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/crew-travel-agent"
+Documentation = "https://github.com/yourusername/crew-travel-agent/blob/main/README.md"
+Repository = "https://github.com/yourusername/crew-travel-agent"
+Issues = "https://github.com/yourusername/crew-travel-agent/issues"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310', 'py311', 'py312', 'py313']
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
